@@ -1,0 +1,3 @@
+github.com/eclipse/openvsx
+github.com/stevengj/nlopt
+github.com/Xilinx-CNS/onload
