@@ -1,0 +1,11 @@
+##python>=3.9
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
+requests
+python-dateutil
+jq
+catboost
